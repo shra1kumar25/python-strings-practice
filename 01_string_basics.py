@@ -476,16 +476,224 @@ print(result)
 
 
 
+
+
+
+text = "python is easy and python is powerful"
+
+result = ""
+
+for char in text:
+    if not char.isdigit():
+        result += char
+
+print(result)
+
+
+
+
+
+
+
+text = "python is easy and python is powerful"
+
+words = text.split()
+frequency = {}
+
+for word in words:
+    if word in frequency:
+        frequency[word] += 1
+    else:
+        frequency[word] = 1
+
+for word, count in frequency.items():
+    print(word, ":", count)
+
+
+
+    text = "programming"
+
+for char in text:
+    if text.count(char) == 1:
+        print("First non-repeating character:", char)
+        break
+
+
+
+
+text = "programming"
+
+if text.isalpha():
+    print("Only alphabets")
+else:
+    print("Contains non-alphabet characters")
+
+
+
+
+
+
+    text = "programming"
+checked = ""
+
+for char in text:
+    if char in checked:
+        print("First repeated character:", char)
+        break
+    checked += char
+
+
+
+    import string
+
+text = "Hello, Python! How are you?"
+result = ""
+
+for char in text:
+    if char not in string.punctuation:
+        result += char
+
+print(result)
+
+
+
+
+text = "abcabcbb"
+
+longest = ""
+current = ""
+
+for char in text:
+    if char in current:
+        current = current[current.index(char) + 1:]
+
+    current += char
+
+    if len(current) > len(longest):
+        longest = current
+
+print("Longest substring:", longest)
+print("Length:", len(longest))
+
+
+
+
+
+
+first = "Python"
+second = "Programming"
+
+result = first + " " + second
+
+print(result)
+
+
+
+text = "Python "
+
+result = text * 3
+
+print(result)
+
+
 text = "Python Programming"
 
-upper = 0
-lower = 0
+
+
+
+
+
+
+a = "Apple"
+b = "Banana"
+
+print(a < b)
+print(a > b)
+print("A" < "a")
+
+
+
+
+
+text = "Hello Python 123 @#$"
+
+digits = 0
+spaces = 0
+special = 0
+
+for char in text:
+    if char.isdigit():
+        digits += 1
+    elif char.isspace():
+        spaces += 1
+    elif not char.isalnum():
+        special += 1
+
+print("Digits:", digits)
+print("Spaces:", spaces)
+print("Special characters:", special)
+
+
+text = "Hello Python"
+
+vowels = 0
+consonants = 0
+
+for char in text.lower():
+    if char in "aeiou":
+        vowels += 1
+    elif char.isalpha():
+        consonants += 1
+
+print("Vowels:", vowels)
+print("Consonants:", consonants)
+
+
+
+# Exercise 18: Count uppercase and lowercase
+text = "Hello Python WORLD"
+uppercase = 0
+lowercase = 0
 
 for char in text:
     if char.isupper():
-        upper += 1
+        uppercase += 1
     elif char.islower():
-        lower += 1
+        lowercase += 1
 
-print("Uppercase:", upper)
-print("Lowercase:", lower)
+print("Uppercase:", uppercase)
+print("Lowercase:", lowercase)
+
+
+# Exercise 19: Count digits, spaces and special characters
+text = "Hello Python 123 @#$"
+digits = 0
+spaces = 0
+special = 0
+
+for char in text:
+    if char.isdigit():
+        digits += 1
+    elif char.isspace():
+        spaces += 1
+    elif not char.isalnum():
+        special += 1
+
+print("Digits:", digits)
+print("Spaces:", spaces)
+print("Special characters:", special)
+
+
+# Exercise 20: Count vowels and consonants
+text = "Hello Python"
+vowels = 0
+consonants = 0
+
+for char in text.lower():
+    if char in "aeiou":
+        vowels += 1
+    elif char.isalpha():
+        consonants += 1
+
+print("Vowels:", vowels)
+print("Consonants:", consonants)
